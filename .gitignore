@@ -1,0 +1,27 @@
+# Data are never committed: download them from the OECD (see README)
+data/**
+!data/**/
+!data/**/.gitkeep
+*.dta
+*.sav
+*.SAV
+*.sas7bdat
+*.zip
+
+# Office files, publications and notebooks from the original project
+*.doc
+*.docx
+*.xls
+*.xlsx
+*.ppt
+*.pptx
+*.pub
+*.pdf
+*.ipynb
+
+# Logs and system files
+output/logs/*
+!output/logs/.gitkeep
+*.log
+*.smcl
+.DS_Store
